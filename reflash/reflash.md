@@ -38,6 +38,6 @@ Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable d
 ### 5. Re-assemble Zero's Back Panel
 1) Seat the LiPo cel in its detent
 2) Carefully seat the Battery Holder into place, ensuring the battery holder will keep the LiPo cel centered in its area and no part of the Holder will puncture the silver skin of the LiPo cel when assembled
-    ![Battery Seat](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/battery-seat.jpg)
+    ![Battery Seat|500](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/battery-seat.jpg)
 3) Re-attach the Back Panel
 4) IMPORTANT! The Back Panel should easily seat into place. If you have to force the enclosure together, the Battery Holder and LiPo cel may not be properly seated.
