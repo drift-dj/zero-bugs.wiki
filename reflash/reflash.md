@@ -7,7 +7,7 @@
 2) Ensure you're using a Drift-OS Flash image (not a Zero Update image).  Drift-OS Flash images are ~200MB in size and are titled **driftos-flash-[version].zip**.
 
 ### 3. Disassemble Zero's Back Panel
-Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable to static shock damage during this process.
+Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable damage from static shock during this process.
 
 1) Ensure Zero is powered off
 2) Use a hex wrench to unbolt Zero's Back Panel
