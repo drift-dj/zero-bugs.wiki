@@ -21,10 +21,11 @@ Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable d
     ![Boot Mode|420](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/boot-mode.jpg)<br>
     ![Paperclip|420](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/boot-mode-paperclip.jpg)
 3) Connect Zero via USB to your Host Computer
-4) Run UUU command (may require sudo on Linux/MacOS):
+4) Run UUU command:
     - `uuu -b emmc_all path_to_unzipped_image/bootloader.bin path_to_unzipped_image/driftos-[version].img`
-    - *Linux/MacOS Example:* 
+    - *Linux/MacOS Example (may require sudo):* 
         `sudo uuu -b emmc_all /Users/drift/Downloads/driftos-flash-0.6.1r15/bootloader.bin /Users/drift/Downloads/driftos-flash-0.6.1r15/driftos-0.6.1r15.img`
+    - **Use caution when copy/pasting** - line breaks when entering command will cause errors
 5) Wait for uuu to enter **waiting for known device** state
 6) Power Zero on
 7) uuu should begin reflashing Zero's internal eMMC with the new drift-os image
