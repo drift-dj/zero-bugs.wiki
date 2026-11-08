@@ -3,8 +3,8 @@
 ### 1. Download UUU
 
 ### 2. Download Re-Flash Image
-Download a drift-os flash Image from the [Builds](xxx) page
-Ensure you're using a Drift-OS Flash image, not a Zero Update image.  Drift-OS Flash images are ~450MB in size and are titled driftos-flash-[version].img. Zero Update images are ~100MB in size and are titled zero-update-[version].img.  Zero Update images cannot be used to re-flash Zero's OS.
+1) Download a drift-os flash Image from the [Builds](xxx) page
+2) Ensure you're using a Drift-OS Flash image, not a Zero Update image.  Drift-OS Flash images are ~450MB in size and are titled driftos-flash-[version].img. Zero Update images are ~100MB in size and are titled zero-update-[version].img.  Zero Update images cannot be used to re-flash Zero's OS.
 
 ### 3. Disassemble Zero's Back Panel
 Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable to static shock damage during this process.
@@ -16,8 +16,8 @@ Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable t
 
 ### 4. Load Image onto Zero
 1) Use a paperclip to move the Boot Mode switch into Reflash Mode
-    ![Boot Mode|420](images/boot-mode.jpg)
-    ![Paperclip|420](images/boot-mode-paperclip.jpg)
+    ![Boot Mode|420](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/boot-mode.jpg)<br>
+    ![Paperclip|420](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/boot-mode-paperclip.jpg)
 2) Connect Zero via USB to your Host Computer
 3) Run UUU command:
     uuu -b [path/to/image/bootloader.bin] [path/to/image/]
