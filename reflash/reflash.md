@@ -25,7 +25,7 @@ Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable d
     - `uuu -b emmc_all path_to_unzipped_image/bootloader.bin path_to_unzipped_image/driftos-[version].img`
     - *Linux/MacOS Example (may require sudo):* 
         `sudo uuu -b emmc_all /Users/drift/Downloads/driftos-flash-0.6.1r15/bootloader.bin /Users/drift/Downloads/driftos-flash-0.6.1r15/driftos-0.6.1r15.img`
-    - **Use caution when copy/pasting** - line breaks when entering command will cause errors
+    - **Use caution when copy/pasting** - line breaks when entering `uuu` command will cause errors
 5) Wait for uuu to enter **waiting for known device** state
 6) Power Zero on
 7) uuu should begin reflashing Zero's internal eMMC with the new drift-os image
