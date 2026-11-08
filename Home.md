@@ -1,14 +1,14 @@
 Welcome to the zero-bugs wiki!
 
 ## Troubleshooting
-- Check [USB Connectivity](troubleshooting/usb_troublshooting.md) Issues
-- Diagnose [Button & Knob Faults]
+- Check [USB Connectivity](https://github.com/drift-dj/zero-bugs/wiki/usb) Issues
+- Diagnose [Button & Knob Faults](https://github.com/drift-dj/zero-bugs/wiki/hmi)
 - Fix [File Import Errors]
 - Fix [Software Update Errors]
 
 ## Re-Flash
-- How to Perform a [Full Re-Flash](reflash/reflash.md) of Zero's OS
+- How to Perform a [Full Re-Flash](https://github.com/drift-dj/zero-bugs/wiki/reflash) of Zero's OS
 
 ## QA Testing
-- How to [Install QA Test Files](qa_files.md) on Zero
-- How to [Execute a QA Test Run](how_to_execute_run.md)
+- How to [Install QA Test Files](https://github.com/drift-dj/zero-bugs/wiki/qa_files) on Zero
+- How to [Execute a QA Test Run](https://github.com/drift-dj/zero-bugs/wiki/how_to_execute_run)
