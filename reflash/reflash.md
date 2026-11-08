@@ -7,7 +7,9 @@ UUU can be cloned from the nxp-imx repo and built from source. See [nxp-imx uuu 
 1) Download and unzip a Drift-OS Flash Image from the [Builds](https://github.com/drift-dj/zero-bugs/blob/main/release/BUILDS.md) page
 2) Ensure you're using a Drift-OS Flash image (not a Zero Update image).  Drift-OS Flash images are ~200MB in size and are titled **driftos-flash-[version].zip**.
 
-### 3. Disassemble Zero's Back Panel
+### 3. Disassemble Zero
+You're going to remvoe Zero's Back Panel. You will not remove the Knobs or Fader Caps during this process, and the Face Panel and PCB will separate from the Back Panel as a single assembly.
+
 Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable damage from static shock during this process.
 
 1) Ensure Zero is powered off
@@ -18,6 +20,7 @@ Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable d
 ### 4. Load Image onto Zero
 1) Ensure Zero is still powered off - removing back panel may trigger Power-On switch
 2) Use a paperclip to move the Boot Mode switch into Reflash Mode
+    - Note that you will need to reach between the Face Panel and the PCB to flip the switch
     ![Boot Mode|420](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/boot-mode.jpg)<br>
     ![Paperclip|420](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/boot-mode-paperclip.jpg)
 3) Connect Zero via USB to your Host Computer
