@@ -23,7 +23,7 @@ Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable d
 3) Connect Zero via USB to your Host Computer
 4) Run UUU command (may require sudo on Linux/MacOS):
     - uuu -b emmc_all **path_to_unzipped_image/bootloader.bin** **path_to_unzipped_image/driftos-[version].img**
-    - MacOS Example: 
+    - *Linux/MacOS Example:* 
         sudo uuu -b emmc_all /Users/drift/Downloads/driftos-flash-0.6.1r15/bootloader.bin /Users/drift/Downloads/driftos-flash-0.6.1r15/driftos-0.6.1r15.img
 5) Wait for uuu to enter **waiting for known device** state
 6) Power Zero on
