@@ -10,7 +10,9 @@ UUU can be cloned from the nxp-imx repo and built from source. See [nxp-imx uuu 
 ### 3. Disassemble Zero
 You're going to remvoe Zero's Back Panel. You will not remove the Knobs or Fader Caps during this process, and the Face Panel and PCB will separate from the Back Panel as a single assembly.
 
-**Use appropriate ESD protection measures.** Zero's exposed PCB will be vulnerable to damage from static shock during this process.
+☠️⚡️☠️ **Use appropriate ESD protection measures.** ☠️⚡️☠️
+
+Zero's exposed PCB will be vulnerable to damage from static shock during this process.
 
 1) Ensure Zero is powered off
 2) Use a 1/16" or 1.5mm hex wrench to unbolt Zero's Back Panel
