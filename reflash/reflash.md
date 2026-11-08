@@ -3,7 +3,7 @@
 ### 1. Download UUU
 
 ### 2. Download Re-Flash Image
-1) Download a drift-os flash Image from the [Builds](xxx) page
+1) Download a Drift-OS Flash Image from the [Builds](xxx) page
 2) Ensure you're using a Drift-OS Flash image, not a Zero Update image.  Drift-OS Flash images are ~450MB in size and are titled driftos-flash-[version].img. Zero Update images are ~100MB in size and are titled zero-update-[version].img.  Zero Update images cannot be used to re-flash Zero's OS.
 
 ### 3. Disassemble Zero's Back Panel
