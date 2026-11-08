@@ -1,6 +1,7 @@
  # How to Re-Flash Zero's OS
 
 ### 1. Download UUU
+UUU can be cloned from the nxp-imx repo and built from source. See [nxp-imx uuu repo](https://github.com/nxp-imx/mfgtools/wiki/UUU) for download and build instructions.
 
 ### 2. Download Re-Flash Image
 1) Download and unzip a Drift-OS Flash Image from the [Builds](https://github.com/drift-dj/zero-bugs/blob/main/release/BUILDS.md) page
