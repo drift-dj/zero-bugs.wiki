@@ -3,7 +3,7 @@
 ### 1. Download UUU
 
 ### 2. Download Re-Flash Image
-1) Download a Drift-OS Flash Image from the [Builds](https://github.com/drift-dj/zero-bugs/blob/main/release/BUILDS.md) page
+1) Download and unzip a Drift-OS Flash Image from the [Builds](https://github.com/drift-dj/zero-bugs/blob/main/release/BUILDS.md) page
 2) Ensure you're using a Drift-OS Flash image (not a Zero Update image).  Drift-OS Flash images are ~200MB in size and are titled **driftos-flash-[version].zip**.
 
 ### 3. Disassemble Zero's Back Panel
@@ -15,19 +15,23 @@ Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable t
 4) Do not remove Knob or Fader Caps
 
 ### 4. Load Image onto Zero
-1) Use a paperclip to move the Boot Mode switch into Reflash Mode
+1) Ensure Zero is still powered off - removing back panel may trigger Power-On switch
+2) Use a paperclip to move the Boot Mode switch into Reflash Mode
     ![Boot Mode|420](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/boot-mode.jpg)<br>
     ![Paperclip|420](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/boot-mode-paperclip.jpg)
-2) Connect Zero via USB to your Host Computer
-3) Run UUU command:
-    uuu -b [path/to/image/bootloader.bin] [path/to/image/]
-4) When uuu enters [waiting for known device] state, power Zero on
-5) uuu should begin reflashing Zero's internal eMMC with the new drift-os image
-6) Wait for uuu to complete reflashing process
-7) Use a paperclip to move the Boot Mode switch into Normal Mode
-8) Hold On/Off button for 7 seconds to power Zero off
-9) Hold On/Off button for 1 second to power Zero on
-8) Verify the expected OS version to appears on the boot screen
+3) Connect Zero via USB to your Host Computer
+4) Run UUU command (may require sudo on Linux/MacOS):
+    - uuu -b emmc_all **path_to_unzipped_image/bootloader.bin** **path_to_unzipped_image/driftos-[version].img**
+    - MacOS Example: 
+        sudo uuu -b emmc_all /Users/drift/Downloads/driftos-flash-0.6.1r15/bootloader.bin /Users/drift/Downloads/driftos-flash-0.6.1r15/driftos-0.6.1r15.img
+5) Wait for uuu to enter **waiting for known device** state
+6) Power Zero on
+7) uuu should begin reflashing Zero's internal eMMC with the new drift-os image
+8) Wait for uuu to complete reflashing process
+9) Use a paperclip to move the Boot Mode switch into Normal Mode
+10) Hold On/Off button for 7 seconds to power Zero off
+11) Hold On/Off button for 1 second to power Zero on
+12) Verify the expected OS version to appears on the boot screen
 
 ### 5. Re-assemble Zero's Back Panel
 1) Seat the LiPo cel in its detent
