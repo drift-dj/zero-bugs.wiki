@@ -21,8 +21,8 @@ Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable d
 1) Ensure Zero is still powered off - removing back panel may trigger Power-On switch
 2) Use a paperclip to move the Boot Mode switch into Reflash Mode
     - Note that you will need to reach between the Face Panel and the PCB to flip the switch
-    ![Boot Mode|420](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/boot-mode.jpg)<br>
-    ![Paperclip|420](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/boot-mode-paperclip.jpg)
+    - ![Paperclip|420](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/boot-mode-paperclip.jpg)<br>
+    - ![Boot Mode|420](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/boot-mode.jpg)
 3) Connect Zero via USB to your Host Computer
 4) Run UUU command:
     - `uuu -b emmc_all path_to_unzipped_image/bootloader.bin path_to_unzipped_image/driftos-[version].img`
