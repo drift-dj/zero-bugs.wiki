@@ -4,7 +4,7 @@
 UUU can be cloned from the nxp-imx repo and built from source. See [nxp-imx uuu repo](https://github.com/nxp-imx/mfgtools/wiki/UUU) for download and build instructions.
 
 ### 2. Download Re-Flash Image
-1) Download and unzip a Drift-OS Flash Image from the [Builds](https://github.com/drift-dj/zero-bugs/blob/main/release/BUILDS.md) page
+1) Download and unzip a Drift-OS Flash Image from the [Releases](https://github.com/drift-dj/zero-bugs/blob/main/release/BUILDS.md) page
 2) Ensure you're using a Drift-OS Flash image (not a Zero Update image).  Drift-OS Flash images are ~200MB in size and are titled **driftos-flash-[version].zip**.
 
 ### 3. Disassemble Zero
