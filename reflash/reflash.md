@@ -10,11 +10,12 @@ UUU can be cloned from the nxp-imx repo and built from source. See [nxp-imx uuu 
 ### 3. Disassemble Zero
 You're going to remvoe Zero's Back Panel. You will not remove the Knobs or Fader Caps during this process, and the Face Panel and PCB will separate from the Back Panel as a single assembly.
 
-Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable damage from static shock during this process.
+**Use appropriate ESD protection measures.** Zero's exposed PCB will be vulnerable to damage from static shock during this process.
 
 1) Ensure Zero is powered off
 2) Use a 1/16" or 1.5mm hex wrench to unbolt Zero's Back Panel
 3) Take care to avoid bending, denting or puncturing Zero's LiPo cell
+4) Take care to retain the On/Off Switch Cap
 4) Do not remove Knob or Fader Caps
 
 ### 4. Load Image onto Zero
@@ -43,4 +44,4 @@ Use appropriate ESD protection measures. Zero's exposed PCB will be vulnerable d
 2) Carefully seat the Battery Holder into place, ensuring the battery holder will keep the LiPo cel centered in its area and no part of the Holder will puncture the silver skin of the LiPo cel when assembled
     ![Battery Seat|500](https://raw.githubusercontent.com/wiki/drift-dj/zero-bugs/reflash/images/battery-seat.jpg)
 3) Re-attach the Back Panel
-4) IMPORTANT! The Back Panel should easily seat into place. If you have to force the enclosure together, the Battery Holder and LiPo cel may not be properly seated.
+4) **IMPORTANT!** The Back Panel should easily seat into place. If you have to force the enclosure together, the Battery Holder and LiPo cel may not be properly seated.
