@@ -2,6 +2,7 @@ Welcome to the zero-bugs wiki!
 
 ## Troubleshooting
 - Check [USB Connectivity](https://github.com/drift-dj/zero-bugs/wiki/usb) Issues
+- Check [Battery](https://github.com/drift-dj/zero-bugs/wiki/battery) Issues
 - Diagnose [Button & Knob Faults](https://github.com/drift-dj/zero-bugs/wiki/hmi)
 - Fix [File Import Errors]
 - Fix [Software Update Errors]
